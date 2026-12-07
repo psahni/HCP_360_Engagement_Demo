@@ -36,3 +36,32 @@ Retain qualifying friction even if it is later fixed or worked around; record th
 Before the final response, run one reporting pass. If candidates remain, run `npx --no-install next internal agent-feedback-instructions` once from the directory whose `package.json` declares `next` without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
 
 <!-- END:nextjs-agent-feedback -->
+
+## Permanent Quality Assurance Policy (Always-On)
+
+**Project**: Compliant AI for HCP Engagement (Next.js + React + TypeScript + Tailwind CSS)
+
+### Mandatory Post-Implementation Review
+
+**AFTER EVERY APPLICATION IMPLEMENTATION TASK** (every feature implementation, UI modification, bug fix, or refactoring task):
+
+1. Invoke the `code-reviewer` skill (`.agents/skills/code-reviewer/SKILL.md`).
+2. Invoke the `acceptance-criteria-reviewer` skill (`.agents/skills/acceptance-criteria-reviewer/SKILL.md`).
+3. Fix safe, relevant defects introduced by the current implementation (without making unrelated refactoring changes).
+4. Re-run the necessary verification checks (`npm run lint`, `npx tsc --noEmit`, `npm run build`, existing tests, and browser inspection where applicable).
+5. Create or update `docs/quality/IMPLEMENTATION-REVIEW.md` with evidence-backed findings and matrix results.
+6. Report any unresolved issues, compliance gaps, or blocked checks before declaring the task complete.
+
+### Recursion Guard
+
+Do **not** run `code-reviewer` or `acceptance-criteria-reviewer` recursively when editing `docs/quality/IMPLEMENTATION-REVIEW.md`, `AGENTS.md`, or the skill files themselves under `.agents/skills/`.
+
+### Prototype & Compliance Guardrails
+
+- Treat this as a minimum workable prototype; mocking is acceptable when explicitly identified.
+- Do not build unnecessary production infrastructure or add real AI integrations unless requested.
+- Use synthetic data only — never include real patient data, real HCP information, or real pharmaceutical product labelling.
+- Never invent regulatory approvals or claim legal compliance.
+- Never claim a check or acceptance criterion passed without actually executing it or verifying concrete implementation evidence.
+- Preserve working functionality, avoid unnecessary changes, and separate current implementation findings from future recommendations.
+

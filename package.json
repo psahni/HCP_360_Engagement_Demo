@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "npx tsx tests/milestone5-coordination.test.ts && npx tsx tests/milestone6-regression.test.ts && npx tsx tests/qa-e2e-report.test.ts",
+    "test:e2e": "playwright test",
+    "qa:snapshot": "npx tsx scripts/generate-qa-snapshot.ts"
   },
   "dependencies": {
     "next": "16.5.0",
@@ -14,6 +17,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",

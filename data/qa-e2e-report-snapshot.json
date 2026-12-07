@@ -1,0 +1,414 @@
+{
+  "suites": [
+    {
+      "title": "audit-trail.spec.ts",
+      "file": "audit-trail.spec.ts",
+      "line": 0,
+      "column": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Core P0 — Append-Only Audit Trail Traceability",
+          "file": "audit-trail.spec.ts",
+          "line": 10,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E2E-12: Append-only audit trail",
+              "ok": true,
+              "tags": [],
+              "file": "audit-trail.spec.ts",
+              "line": 11,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 3187,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:51.705Z"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "engagement-coordination.spec.ts",
+      "file": "engagement-coordination.spec.ts",
+      "line": 0,
+      "column": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Core P0 — Engagement Coordination, Consent & Country Guardrails",
+          "file": "engagement-coordination.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E2E-09: Detect overlapping outreach",
+              "ok": true,
+              "tags": [],
+              "file": "engagement-coordination.spec.ts",
+              "line": 9,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 665,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:51.723Z"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "E2E-10: Pending consent or opt-out blocks outreach",
+              "ok": true,
+              "tags": [],
+              "file": "engagement-coordination.spec.ts",
+              "line": 70,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 829,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:51.714Z"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "E2E-11: Country restrictions block outreach",
+              "ok": true,
+              "tags": [],
+              "file": "engagement-coordination.spec.ts",
+              "line": 171,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 758,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:51.720Z"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "hcp-360-profile.spec.ts",
+      "file": "hcp-360-profile.spec.ts",
+      "line": 0,
+      "column": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Core P0 — HCP 360° Unified Profile & Interaction Separation",
+          "file": "hcp-360-profile.spec.ts",
+          "line": 9,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E2E-07: HCP 360° profile and four-channel interaction history",
+              "ok": true,
+              "tags": [],
+              "file": "hcp-360-profile.spec.ts",
+              "line": 10,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 1021,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:51.713Z"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "E2E-08: Routine interaction does not become a medical inquiry",
+              "ok": true,
+              "tags": [],
+              "file": "hcp-360-profile.spec.ts",
+              "line": 149,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 519,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:52.683Z"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "medical-inquiries.spec.ts",
+      "file": "medical-inquiries.spec.ts",
+      "line": 0,
+      "column": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Core P0 — Medical Inquiry Intake, Content Validation & Safety Escalation",
+          "file": "medical-inquiries.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E2E-01: Submit inquiry and automatic processing",
+              "ok": true,
+              "tags": [],
+              "file": "medical-inquiries.spec.ts",
+              "line": 12,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 1890,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:52.753Z"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "E2E-02: Retrieve current approved country-valid content",
+              "ok": true,
+              "tags": [],
+              "file": "medical-inquiries.spec.ts",
+              "line": 106,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 1727,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:52.808Z"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "E2E-03: Reject expired, unapproved, future-effective and wrong-country content",
+              "ok": true,
+              "tags": [],
+              "file": "medical-inquiries.spec.ts",
+              "line": 166,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 4724,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:53.003Z"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "E2E-04: Escalate safety inquiry and withhold draft",
+              "ok": true,
+              "tags": [],
+              "file": "medical-inquiries.spec.ts",
+              "line": 280,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 1814,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:53.214Z"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "review-approval-rbac.spec.ts",
+      "file": "review-approval-rbac.spec.ts",
+      "line": 0,
+      "column": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Core P0 — Medical Affairs Review, Approval, Controlled Release & RBAC",
+          "file": "review-approval-rbac.spec.ts",
+          "line": 9,
+          "column": 6,
+          "specs": [
+            {
+              "title": "E2E-05: Medical Affairs review, edit, approve and controlled release",
+              "ok": true,
+              "tags": [],
+              "file": "review-approval-rbac.spec.ts",
+              "line": 10,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 632,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:54.546Z"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "E2E-06: Intake Coordinator cannot approve",
+              "ok": true,
+              "tags": [],
+              "file": "review-approval-rbac.spec.ts",
+              "line": 129,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 446,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:54.654Z"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "smoke.spec.ts",
+      "file": "smoke.spec.ts",
+      "line": 0,
+      "column": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Smoke: Application Boot & Dashboard Render",
+          "file": "smoke.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "opens the application and renders the MedConnect AI Dashboard cleanly",
+              "ok": true,
+              "tags": [],
+              "file": "smoke.spec.ts",
+              "line": 4,
+              "column": 3,
+              "tests": [
+                {
+                  "projectName": "chromium",
+                  "expectedStatus": "passed",
+                  "status": "expected",
+                  "results": [
+                    {
+                      "status": "passed",
+                      "duration": 159,
+                      "retry": 0,
+                      "startTime": "2026-12-07T05:22:55.044Z"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-07T05:22:48.617Z",
+    "duration": 9137.323,
+    "expected": 13,
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 0
+  }
+}
